@@ -1,0 +1,12 @@
+# Archivos del sistema
+.DS_Store
+*.log
+*.tmp
+
+# Configuración de VSCode
+.vscode/
+
+# Configuración de Docker, Terraform, n8n
+.docker/
+.terraform.d/
+.n8n/
